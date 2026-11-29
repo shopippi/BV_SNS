@@ -1,11 +1,35 @@
 {
- "fetched_at": "2026-11-28T17:30:12+09:00",
+ "fetched_at": "2026-11-29T16:59:36+09:00",
  "followers": 539,
  "posts": [
   {
+   "id": "2126916141885096224",
+   "created_at": "2026-11-29T05:48:19.000Z",
+   "impressions": 49,
+   "reposts": 1,
+   "quotes": 0,
+   "likes": 1,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 1,
+   "text": "持ち歩くなら、スマートに。 ＼ Lana Pen Plus 9K ／ 細身のペン型ボディに、しっかりとした吸いごたえ。 ✔︎ スリムなペン型デザイン ✔︎ フローズンシリーズの強い清涼感 持ち運びやすさと、爽快な吸い心地を一本に。 #ニコパフ #vape #lana https://t.co/1mB6jRMaUD"
+  },
+  {
+   "id": "2126686511311864263",
+   "created_at": "2026-11-28T14:35:50.000Z",
+   "impressions": 99,
+   "reposts": 0,
+   "quotes": 0,
+   "likes": 1,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 2,
+   "text": "王道かつ最強の一本。 ✔︎Marbo bar 9k 日常のVAPE体験を一段引き上げる、プレミアムモデル。 迷ったらまずこれ、という一本です。 https://t.co/FepuyScXJo"
+  },
+  {
    "id": "2126328274368471166",
    "created_at": "2026-11-27T14:52:20.000Z",
-   "impressions": 68,
+   "impressions": 106,
    "reposts": 0,
    "quotes": 0,
    "likes": 1,
@@ -17,7 +41,7 @@
   {
    "id": "2125549833356562612",
    "created_at": "2026-11-25T11:19:05.000Z",
-   "impressions": 134,
+   "impressions": 156,
    "reposts": 0,
    "quotes": 0,
    "likes": 3,
@@ -29,7 +53,7 @@
   {
    "id": "2125227933610782858",
    "created_at": "2026-11-24T13:59:58.000Z",
-   "impressions": 108,
+   "impressions": 116,
    "reposts": 0,
    "quotes": 0,
    "likes": 1,
@@ -41,7 +65,7 @@
   {
    "id": "2124843421198319756",
    "created_at": "2026-11-23T12:32:03.000Z",
-   "impressions": 403,
+   "impressions": 417,
    "reposts": 1,
    "quotes": 0,
    "likes": 9,
@@ -53,7 +77,7 @@
   {
    "id": "2124344807359439246",
    "created_at": "2026-11-22T03:30:45.000Z",
-   "impressions": 163,
+   "impressions": 168,
    "reposts": 1,
    "quotes": 0,
    "likes": 1,
@@ -65,7 +89,7 @@
   {
    "id": "2123992497210941600",
    "created_at": "2026-11-21T04:10:47.000Z",
-   "impressions": 245,
+   "impressions": 250,
    "reposts": 1,
    "quotes": 0,
    "likes": 4,
@@ -73,41 +97,15 @@
    "bookmarks": 0,
    "images": 2,
    "text": "✔︎Lana Pen Plus 9K ライチ味 花のような香りが、そのまま香る 細身のペン型で、胸ポケットに収まるのも嬉しいポイント😌 https://t.co/yJFNZIqDOQ"
-  },
-  {
-   "id": "2123599398122983865",
-   "created_at": "2026-11-20T02:08:45.000Z",
-   "impressions": 127,
-   "reposts": 0,
-   "quotes": 0,
-   "likes": 3,
-   "replies": 0,
-   "bookmarks": 0,
-   "images": 1,
-   "text": "𝗟𝗔𝗡𝗔 𝗣𝗘𝗡 𝗣𝗟𝗨𝗦 𝟵𝗞｜スイカ味 🍉 熟したスイカの甘さに、キリッと強めの冷たさ。 フローズン系の中でも、スイカの甘さをしっかり感じられるフレーバーです。 暖房のきいた部屋で、ひんやりした味が恋しくなったときにも。 在庫は十分にご用意しています。 https://t.co/AqHP9saDVF"
   }
  ],
- "rivals_new": [
-  {
-   "account": "Cross_Vape",
-   "id": "2126253458693275792",
-   "created_at": "2026-11-27T09:55:03.000Z",
-   "impressions": 308,
-   "reposts": 0,
-   "quotes": 0,
-   "likes": 7,
-   "replies": 0,
-   "images": 0,
-   "is_quote": 0,
-   "text": "今日はどっちの味にしようか、迷う日もありますよね。 ニコチンフリーの Fizzy Twins は、1本に2つの味。吸い口のスライドで切りかえられる使い捨てタイプです。いまセールで3,500円（通常3,980円）です。 ※このアカウントは20歳以上の方に向けたものです。 #ニコチンフリー"
-  }
- ],
+ "rivals_new": [],
  "rivals_total": 360,
  "rivals_median": {
-  "nicopuff_pr": 818,
-  "mymoods_vape": 342,
-  "nicohub_japan": 1586,
   "vapepenzonejp": 790,
-  "Cross_Vape": 320
+  "mymoods_vape": 342,
+  "nicopuff_pr": 818,
+  "Cross_Vape": 320,
+  "nicohub_japan": 1586
  }
 }
