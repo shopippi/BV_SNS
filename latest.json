@@ -1,14 +1,26 @@
 {
- "fetched_at": "2026-12-02T01:42:47+09:00",
- "followers": 539,
+ "fetched_at": "2026-12-03T07:07:43+09:00",
+ "followers": 747,
  "posts": [
+  {
+   "id": "2127951278634594705",
+   "created_at": "2026-12-02T02:21:34.000Z",
+   "impressions": 6477,
+   "reposts": 310,
+   "quotes": 3,
+   "likes": 312,
+   "replies": 30,
+   "bookmarks": 11,
+   "images": 1,
+   "text": "＼ Bandvape プレゼント企画 🎁 ／ LANA FIZZ 12K を抽選で 3名様 にプレゼント！ 【応募方法】 ① @BANDVAPE_ をフォロー ② この投稿にいいね ③ この投稿をリポスト 📅 応募期間：12/2（水）〜12/9（水） たくさんのご応募お待ちしております！ #Bandvape #プレゼント企画 https://t.co/Spk82EcDQc"
+  },
   {
    "id": "2127760900245627269",
    "created_at": "2026-12-01T13:45:05.000Z",
-   "impressions": 106,
-   "reposts": 1,
+   "impressions": 491,
+   "reposts": 5,
    "quotes": 0,
-   "likes": 3,
+   "likes": 12,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -17,10 +29,10 @@
   {
    "id": "2127243715349713389",
    "created_at": "2026-11-30T03:29:58.000Z",
-   "impressions": 222,
+   "impressions": 309,
    "reposts": 0,
    "quotes": 0,
-   "likes": 4,
+   "likes": 5,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -29,7 +41,7 @@
   {
    "id": "2127005943196237962",
    "created_at": "2026-11-29T11:45:09.000Z",
-   "impressions": 83,
+   "impressions": 143,
    "reposts": 0,
    "quotes": 0,
    "likes": 0,
@@ -41,7 +53,7 @@
   {
    "id": "2126916141885096224",
    "created_at": "2026-11-29T05:48:19.000Z",
-   "impressions": 208,
+   "impressions": 260,
    "reposts": 3,
    "quotes": 0,
    "likes": 3,
@@ -53,7 +65,7 @@
   {
    "id": "2126686511311864263",
    "created_at": "2026-11-28T14:35:50.000Z",
-   "impressions": 155,
+   "impressions": 191,
    "reposts": 0,
    "quotes": 0,
    "likes": 1,
@@ -65,7 +77,7 @@
   {
    "id": "2126328274368471166",
    "created_at": "2026-11-27T14:52:20.000Z",
-   "impressions": 139,
+   "impressions": 158,
    "reposts": 0,
    "quotes": 0,
    "likes": 1,
@@ -77,7 +89,7 @@
   {
    "id": "2125549833356562612",
    "created_at": "2026-11-25T11:19:05.000Z",
-   "impressions": 188,
+   "impressions": 210,
    "reposts": 0,
    "quotes": 0,
    "likes": 3,
@@ -85,41 +97,15 @@
    "bookmarks": 0,
    "images": 1,
    "text": "夜に合うスイカ。 MARBO BAR 9K スイカ味は、甘さよりもみずみずしさが先にくるタイプ。 冬でも重たく感じないので、部屋で静かに過ごす時間に合わせやすいです。 季節外れの味ですが、最近また手に取る人が増えてきました。 ⚠️20歳以上の方へ。 #BANDVAPE #MARBOBAR #スイカ味 #使い捨てVAPE https://t.co/D9eodpeSv3"
-  },
-  {
-   "id": "2125227933610782858",
-   "created_at": "2026-11-24T13:59:58.000Z",
-   "impressions": 136,
-   "reposts": 0,
-   "quotes": 0,
-   "likes": 1,
-   "replies": 0,
-   "bookmarks": 0,
-   "images": 1,
-   "text": "𝗟𝗔𝗡𝗔 𝗣𝗘𝗡 𝗣𝗟𝗨𝗦 𝟵𝗞 ― 𝗙𝗥𝗢𝗭𝗘𝗡 𝗚𝗥𝗔𝗣𝗘 ― フローズングレープ味🍇 濃厚なぶどうの甘さと、すっきりとした冷涼感が特徴のフレーバーです。 ※20歳以上の方向けの商品です。 #LANAPENPLUS #ラナペン #フローズングレープ #BANDVAPE https://t.co/PPaUsaiGdS"
   }
  ],
- "rivals_new": [
-  {
-   "account": "Cross_Vape",
-   "id": "2127598572262834400",
-   "created_at": "2026-12-01T03:00:03.000Z",
-   "impressions": 261,
-   "reposts": 0,
-   "quotes": 0,
-   "likes": 4,
-   "replies": 0,
-   "images": 0,
-   "is_quote": 0,
-   "text": "ボタンひとつで、味が変わる。 画面つき・Type-C充電の FIZZY SMART。 気分で選べるって、ちょっといい。 ニコチンフリーモデル、いまセールで4,000円（通常4,980円）。 ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #ニコチンフリー"
-  }
- ],
+ "rivals_new": [],
  "rivals_total": 362,
  "rivals_median": {
-  "vapepenzonejp": 790,
   "mymoods_vape": 342,
-  "Cross_Vape": 313,
   "nicohub_japan": 1586,
-  "nicopuff_pr": 818
+  "nicopuff_pr": 818,
+  "vapepenzonejp": 790,
+  "Cross_Vape": 313
  }
 }
