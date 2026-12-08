@@ -1,14 +1,26 @@
 {
- "fetched_at": "2026-12-07T18:04:38+09:00",
- "followers": 805,
+ "fetched_at": "2026-12-08T20:21:36+09:00",
+ "followers": 811,
  "posts": [
+  {
+   "id": "2130173505627111443",
+   "created_at": "2026-12-08T05:31:55.000Z",
+   "impressions": 133,
+   "reposts": 1,
+   "quotes": 0,
+   "likes": 3,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 1,
+   "text": "ぶどうの甘さのあとに、ひやっとした後味が来る。 LANA FIZZ 12K グレープアイス味は、甘いだけで終わらないところが気に入っています。 夜、ひと息つきたいときに手が伸びる一本です。 商品ページはプロフィールのリンクから。 ※20歳以上の方向けの商品です。 #BANDVAPE #LANAFIZZ #グレープアイス https://t.co/M97y8mAW9z"
+  },
   {
    "id": "2129836256624550245",
    "created_at": "2026-12-07T07:11:48.000Z",
-   "impressions": 197,
-   "reposts": 4,
+   "impressions": 533,
+   "reposts": 6,
    "quotes": 1,
-   "likes": 6,
+   "likes": 14,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -17,7 +29,7 @@
   {
    "id": "2129467842643009700",
    "created_at": "2026-12-06T06:47:51.000Z",
-   "impressions": 253,
+   "impressions": 302,
    "reposts": 3,
    "quotes": 0,
    "likes": 9,
@@ -29,7 +41,7 @@
   {
    "id": "2129043245665792080",
    "created_at": "2026-12-05T02:40:40.000Z",
-   "impressions": 125,
+   "impressions": 150,
    "reposts": 1,
    "quotes": 0,
    "likes": 2,
@@ -41,7 +53,7 @@
   {
    "id": "2128762372454302192",
    "created_at": "2026-12-04T08:04:34.000Z",
-   "impressions": 265,
+   "impressions": 287,
    "reposts": 3,
    "quotes": 1,
    "likes": 5,
@@ -53,7 +65,7 @@
   {
    "id": "2128413596531253272",
    "created_at": "2026-12-03T08:58:40.000Z",
-   "impressions": 655,
+   "impressions": 675,
    "reposts": 4,
    "quotes": 1,
    "likes": 16,
@@ -65,49 +77,37 @@
   {
    "id": "2127951278634594705",
    "created_at": "2026-12-02T02:21:34.000Z",
-   "impressions": 9677,
-   "reposts": 392,
+   "impressions": 10253,
+   "reposts": 397,
    "quotes": 10,
-   "likes": 389,
-   "replies": 39,
-   "bookmarks": 13,
+   "likes": 394,
+   "replies": 41,
+   "bookmarks": 14,
    "images": 1,
    "text": "＼ Bandvape プレゼント企画 🎁 ／ LANA FIZZ 12K を抽選で 3名様 にプレゼント！ 【応募方法】 ① @BANDVAPE_ をフォロー ② この投稿にいいね ③ この投稿をリポスト 📅 応募期間：12/2（水）〜12/9（水） たくさんのご応募お待ちしております！ #Bandvape #プレゼント企画 https://t.co/Spk82EcDQc"
-  },
-  {
-   "id": "2127760900245627269",
-   "created_at": "2026-12-01T13:45:05.000Z",
-   "impressions": 645,
-   "reposts": 5,
-   "quotes": 0,
-   "likes": 13,
-   "replies": 0,
-   "bookmarks": 0,
-   "images": 1,
-   "text": "【再入荷のお知らせ】 𝗟𝗔𝗡𝗔 𝗙𝗜𝗭𝗭 𝟭𝟮𝗞 今回入荷したフレーバーはこちらの3種類。 ✔️GRAPE ICE｜グレープアイス ✔️COLD LYCHEE｜コールドライチ ✔️ICED COLA｜アイスコーラ 大人気商品がかえってきました。 ※20歳以上の方を対象とした商品です。 #BANDVAPE #LANAVAPE #LANAFIZZ #VAPE https://t.co/MJ6rIvLo"
   }
  ],
  "rivals_new": [
   {
    "account": "Cross_Vape",
-   "id": "2129772897753506016",
-   "created_at": "2026-12-07T03:00:02.000Z",
-   "impressions": 251,
-   "reposts": 3,
+   "id": "2130135288534249972",
+   "created_at": "2026-12-08T03:00:03.000Z",
+   "impressions": 333,
+   "reposts": 5,
    "quotes": 0,
-   "likes": 8,
+   "likes": 9,
    "replies": 0,
    "images": 0,
    "is_quote": 0,
-   "text": "月曜日。今週は、どの味からはじめますか？ FIZZY SMART なら、ボタンひとつで味を切りかえ。 クロスベイプのニコチンフリーモデル、いまセールで4,000円（通常4,980円）。 ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #ニコチンフリー"
+   "text": "クロスベイプから、ひとことメモ。 飛行機に乗るときは、VAPEは預けずに手荷物へ（国土交通省）。 年末の帰省の前に、覚えておいてくださいね。 ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #VAPE"
   }
  ],
- "rivals_total": 367,
+ "rivals_total": 368,
  "rivals_median": {
-  "Cross_Vape": 309,
-  "nicopuff_pr": 818,
+  "Cross_Vape": 313,
   "vapepenzonejp": 790,
   "nicohub_japan": 1586,
+  "nicopuff_pr": 818,
   "mymoods_vape": 342
  }
 }
