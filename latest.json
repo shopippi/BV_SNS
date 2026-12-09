@@ -1,14 +1,26 @@
 {
- "fetched_at": "2026-12-08T20:21:36+09:00",
- "followers": 811,
+ "fetched_at": "2026-12-09T21:04:01+09:00",
+ "followers": 818,
  "posts": [
+  {
+   "id": "2130488033644585376",
+   "created_at": "2026-12-09T02:21:44.000Z",
+   "impressions": 1058,
+   "reposts": 9,
+   "quotes": 0,
+   "likes": 17,
+   "replies": 1,
+   "bookmarks": 0,
+   "images": 0,
+   "text": "パフマではあの人気商品が手に入る プレゼント企画が始まってます🎁 https://t.co/E3VZgzNFHG"
+  },
   {
    "id": "2130173505627111443",
    "created_at": "2026-12-08T05:31:55.000Z",
-   "impressions": 133,
+   "impressions": 222,
    "reposts": 1,
    "quotes": 0,
-   "likes": 3,
+   "likes": 5,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -17,7 +29,7 @@
   {
    "id": "2129836256624550245",
    "created_at": "2026-12-07T07:11:48.000Z",
-   "impressions": 533,
+   "impressions": 595,
    "reposts": 6,
    "quotes": 1,
    "likes": 14,
@@ -29,7 +41,7 @@
   {
    "id": "2129467842643009700",
    "created_at": "2026-12-06T06:47:51.000Z",
-   "impressions": 302,
+   "impressions": 334,
    "reposts": 3,
    "quotes": 0,
    "likes": 9,
@@ -41,7 +53,7 @@
   {
    "id": "2129043245665792080",
    "created_at": "2026-12-05T02:40:40.000Z",
-   "impressions": 150,
+   "impressions": 170,
    "reposts": 1,
    "quotes": 0,
    "likes": 2,
@@ -53,7 +65,7 @@
   {
    "id": "2128762372454302192",
    "created_at": "2026-12-04T08:04:34.000Z",
-   "impressions": 287,
+   "impressions": 303,
    "reposts": 3,
    "quotes": 1,
    "likes": 5,
@@ -65,49 +77,23 @@
   {
    "id": "2128413596531253272",
    "created_at": "2026-12-03T08:58:40.000Z",
-   "impressions": 675,
-   "reposts": 4,
+   "impressions": 694,
+   "reposts": 5,
    "quotes": 1,
-   "likes": 16,
+   "likes": 17,
    "replies": 4,
    "bookmarks": 1,
    "images": 1,
    "text": "LANA 12K、どのフレーバーが気になりますか？🤔 ✔️ アイスコーラ コーラの爽快感。男性のお客様に人気！ ✔️ コールドライチ ライチの華やかな香り。女性のお客様に人気！ ✔️ グレープアイス すっきりしたぶどう味。甘さ控えめが好きな方に🍇 ※20歳以上の方が対象です。 #BandVape #LANA12K https://t.co/KyWmNtgJFt"
-  },
-  {
-   "id": "2127951278634594705",
-   "created_at": "2026-12-02T02:21:34.000Z",
-   "impressions": 10253,
-   "reposts": 397,
-   "quotes": 10,
-   "likes": 394,
-   "replies": 41,
-   "bookmarks": 14,
-   "images": 1,
-   "text": "＼ Bandvape プレゼント企画 🎁 ／ LANA FIZZ 12K を抽選で 3名様 にプレゼント！ 【応募方法】 ① @BANDVAPE_ をフォロー ② この投稿にいいね ③ この投稿をリポスト 📅 応募期間：12/2（水）〜12/9（水） たくさんのご応募お待ちしております！ #Bandvape #プレゼント企画 https://t.co/Spk82EcDQc"
   }
  ],
- "rivals_new": [
-  {
-   "account": "Cross_Vape",
-   "id": "2130135288534249972",
-   "created_at": "2026-12-08T03:00:03.000Z",
-   "impressions": 333,
-   "reposts": 5,
-   "quotes": 0,
-   "likes": 9,
-   "replies": 0,
-   "images": 0,
-   "is_quote": 0,
-   "text": "クロスベイプから、ひとことメモ。 飛行機に乗るときは、VAPEは預けずに手荷物へ（国土交通省）。 年末の帰省の前に、覚えておいてくださいね。 ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #VAPE"
-  }
- ],
+ "rivals_new": [],
  "rivals_total": 368,
  "rivals_median": {
+  "mymoods_vape": 342,
+  "nicohub_japan": 1586,
   "Cross_Vape": 313,
   "vapepenzonejp": 790,
-  "nicohub_japan": 1586,
-  "nicopuff_pr": 818,
-  "mymoods_vape": 342
+  "nicopuff_pr": 818
  }
 }
