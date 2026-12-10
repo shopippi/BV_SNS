@@ -1,14 +1,38 @@
 {
- "fetched_at": "2026-12-09T21:04:01+09:00",
+ "fetched_at": "2026-12-10T23:52:52+09:00",
  "followers": 818,
  "posts": [
   {
+   "id": "2130919073802551760",
+   "created_at": "2026-12-10T06:54:32.000Z",
+   "impressions": 1762,
+   "reposts": 4,
+   "quotes": 2,
+   "likes": 15,
+   "replies": 3,
+   "bookmarks": 0,
+   "images": 0,
+   "text": "━━━━━━━━━ 📢 当選者発表 ━━━━━━━━━ 今回もたくさんのご応募ありがとうございました！ 当選者はこちら▼▼ 🎁 @ATK26ATK 🎁 @sanjinoyome 🎁 @KVapelife ご当選おめでとうございます🎊 当選された方には、こちらのアカウントよりDMにてご連絡いたします📩 https://t.co/jllSPZ35Ik"
+  },
+  {
+   "id": "2130689339445387764",
+   "created_at": "2026-12-09T15:41:39.000Z",
+   "impressions": 69,
+   "reposts": 2,
+   "quotes": 0,
+   "likes": 2,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 0,
+   "text": "ありがとうございます🥰🥰 https://t.co/bABkYzYeMy"
+  },
+  {
    "id": "2130488033644585376",
    "created_at": "2026-12-09T02:21:44.000Z",
-   "impressions": 1058,
-   "reposts": 9,
+   "impressions": 1294,
+   "reposts": 11,
    "quotes": 0,
-   "likes": 17,
+   "likes": 23,
    "replies": 1,
    "bookmarks": 0,
    "images": 0,
@@ -17,7 +41,7 @@
   {
    "id": "2130173505627111443",
    "created_at": "2026-12-08T05:31:55.000Z",
-   "impressions": 222,
+   "impressions": 248,
    "reposts": 1,
    "quotes": 0,
    "likes": 5,
@@ -29,7 +53,7 @@
   {
    "id": "2129836256624550245",
    "created_at": "2026-12-07T07:11:48.000Z",
-   "impressions": 595,
+   "impressions": 629,
    "reposts": 6,
    "quotes": 1,
    "likes": 14,
@@ -41,7 +65,7 @@
   {
    "id": "2129467842643009700",
    "created_at": "2026-12-06T06:47:51.000Z",
-   "impressions": 334,
+   "impressions": 352,
    "reposts": 3,
    "quotes": 0,
    "likes": 9,
@@ -53,7 +77,7 @@
   {
    "id": "2129043245665792080",
    "created_at": "2026-12-05T02:40:40.000Z",
-   "impressions": 170,
+   "impressions": 178,
    "reposts": 1,
    "quotes": 0,
    "likes": 2,
@@ -61,39 +85,29 @@
    "bookmarks": 0,
    "images": 1,
    "text": "今月は売り切れ商品がたくさん 入荷する予定です🗓️ 是非フォローしてお待ちください✔️ https://t.co/Q5l8Oav5eu"
-  },
-  {
-   "id": "2128762372454302192",
-   "created_at": "2026-12-04T08:04:34.000Z",
-   "impressions": 303,
-   "reposts": 3,
-   "quotes": 1,
-   "likes": 5,
-   "replies": 0,
-   "bookmarks": 0,
-   "images": 1,
-   "text": "LANA FIZZ 12k セール価格で販売中📢 https://t.co/73YkhApX0u"
-  },
-  {
-   "id": "2128413596531253272",
-   "created_at": "2026-12-03T08:58:40.000Z",
-   "impressions": 694,
-   "reposts": 5,
-   "quotes": 1,
-   "likes": 17,
-   "replies": 4,
-   "bookmarks": 1,
-   "images": 1,
-   "text": "LANA 12K、どのフレーバーが気になりますか？🤔 ✔️ アイスコーラ コーラの爽快感。男性のお客様に人気！ ✔️ コールドライチ ライチの華やかな香り。女性のお客様に人気！ ✔️ グレープアイス すっきりしたぶどう味。甘さ控えめが好きな方に🍇 ※20歳以上の方が対象です。 #BandVape #LANA12K https://t.co/KyWmNtgJFt"
   }
  ],
- "rivals_new": [],
- "rivals_total": 368,
+ "rivals_new": [
+  {
+   "account": "Cross_Vape",
+   "id": "2130860068631646658",
+   "created_at": "2026-12-10T03:00:04.000Z",
+   "impressions": 222,
+   "reposts": 3,
+   "quotes": 0,
+   "likes": 5,
+   "replies": 0,
+   "images": 0,
+   "is_quote": 0,
+   "text": "スライドひとつで、気分チェンジ。 Fizzy Twins は、1本に2つの味が入ったニコチン0mgの使い捨てタイプ。 クロスベイプでいまセール3,500円（通常3,980円）。 ご相談は公式LINEへ https://t.co/SfDKWSEfgz ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #ニコチンフリー"
+  }
+ ],
+ "rivals_total": 369,
  "rivals_median": {
-  "mymoods_vape": 342,
-  "nicohub_japan": 1586,
-  "Cross_Vape": 313,
   "vapepenzonejp": 790,
-  "nicopuff_pr": 818
+  "nicohub_japan": 1586,
+  "nicopuff_pr": 818,
+  "mymoods_vape": 342,
+  "Cross_Vape": 309
  }
 }
