@@ -1,11 +1,23 @@
 {
- "fetched_at": "2026-12-16T04:52:17+09:00",
- "followers": 825,
+ "fetched_at": "2026-12-16T20:56:45+09:00",
+ "followers": 827,
  "posts": [
+  {
+   "id": "2133157094639763554",
+   "created_at": "2026-12-16T11:07:38.000Z",
+   "impressions": 122,
+   "reposts": 2,
+   "quotes": 1,
+   "likes": 5,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 0,
+   "text": "もうすぐ締め切りです💨 https://t.co/E3VZgzNFHG"
+  },
   {
    "id": "2132335537495363775",
    "created_at": "2026-12-14T04:43:03.000Z",
-   "impressions": 1460,
+   "impressions": 1519,
    "reposts": 6,
    "quotes": 1,
    "likes": 18,
@@ -17,7 +29,7 @@
   {
    "id": "2132141490524782721",
    "created_at": "2026-12-13T15:51:59.000Z",
-   "impressions": 654,
+   "impressions": 685,
    "reposts": 9,
    "quotes": 1,
    "likes": 11,
@@ -29,7 +41,7 @@
   {
    "id": "2131938277993451656",
    "created_at": "2026-12-13T02:24:29.000Z",
-   "impressions": 1019,
+   "impressions": 1030,
    "reposts": 14,
    "quotes": 0,
    "likes": 23,
@@ -41,7 +53,7 @@
   {
    "id": "2131934513634890238",
    "created_at": "2026-12-13T02:09:32.000Z",
-   "impressions": 323,
+   "impressions": 336,
    "reposts": 3,
    "quotes": 0,
    "likes": 6,
@@ -53,7 +65,7 @@
   {
    "id": "2131933530586546286",
    "created_at": "2026-12-13T02:05:37.000Z",
-   "impressions": 399,
+   "impressions": 411,
    "reposts": 2,
    "quotes": 2,
    "likes": 6,
@@ -65,7 +77,7 @@
   {
    "id": "2131581053022482696",
    "created_at": "2026-12-12T02:45:00.000Z",
-   "impressions": 344,
+   "impressions": 356,
    "reposts": 4,
    "quotes": 0,
    "likes": 12,
@@ -77,49 +89,37 @@
   {
    "id": "2131251072413135154",
    "created_at": "2026-12-11T04:53:47.000Z",
-   "impressions": 459,
+   "impressions": 471,
    "reposts": 5,
    "quotes": 0,
-   "likes": 14,
+   "likes": 15,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
    "text": "✔️Lana Fizz 12K ダブルマンゴー味 完熟マンゴーと青いマンゴーを重ねた二層構成。 はじめに濃い甘さが来て、後半に酸味が出ます。 トロピカル系ではもっとも濃いフレーバーです。 出力を上げると甘さの側が強く出ます。 #LANAFIZZ #ダブルマンゴー #BANDVAPE #ベイプ #使い捨てベイプ https://t.co/4WEuIOEKZB"
-  },
-  {
-   "id": "2130919073802551760",
-   "created_at": "2026-12-10T06:54:32.000Z",
-   "impressions": 2400,
-   "reposts": 6,
-   "quotes": 2,
-   "likes": 22,
-   "replies": 5,
-   "bookmarks": 0,
-   "images": 0,
-   "text": "━━━━━━━━━ 📢 当選者発表 ━━━━━━━━━ 今回もたくさんのご応募ありがとうございました！ 当選者はこちら▼▼ 🎁 @ATK26ATK 🎁 @sanjinoyome 🎁 @KVapelife ご当選おめでとうございます🎊 当選された方には、こちらのアカウントよりDMにてご連絡いたします📩 https://t.co/jllSPZ35Ik"
   }
  ],
  "rivals_new": [
   {
    "account": "Cross_Vape",
-   "id": "2132672001244594469",
-   "created_at": "2026-12-15T03:00:02.000Z",
-   "impressions": 222,
-   "reposts": 2,
+   "id": "2133034396567683134",
+   "created_at": "2026-12-16T03:00:04.000Z",
+   "impressions": 209,
+   "reposts": 0,
    "quotes": 0,
-   "likes": 5,
+   "likes": 8,
    "replies": 0,
    "images": 0,
    "is_quote": 0,
-   "text": "「どっちが合うかな？」 そんな相談も、クロスベイプ公式LINEで受けつけています。 ニコチンフリーモデルのことなら、気軽にどうぞ。 https://t.co/SfDKWSEfgz ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #ニコチンフリー"
+   "text": "12月も、ニコチンフリーの2モデルはセール中。 1本で2つの味の Fizzy Twins は3,500円、 ボタンで味を切りかえる FIZZY SMART は4,000円。 年末のおともに、クロスベイプからどうぞ。 ※このアカウントは20歳以上の方に向けたものです。 #クロスベイプ #ニコチンフリー"
   }
  ],
- "rivals_total": 373,
+ "rivals_total": 374,
  "rivals_median": {
-  "vapepenzonejp": 790,
   "mymoods_vape": 342,
-  "Cross_Vape": 307,
-  "nicopuff_pr": 818,
-  "nicohub_japan": 1586
+  "nicohub_japan": 1586,
+  "Cross_Vape": 305,
+  "vapepenzonejp": 790,
+  "nicopuff_pr": 818
  }
 }
