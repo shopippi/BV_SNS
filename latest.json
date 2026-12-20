@@ -1,14 +1,26 @@
 {
- "fetched_at": "2026-12-19T14:46:40+09:00",
- "followers": 1174,
+ "fetched_at": "2026-12-20T14:44:09+09:00",
+ "followers": 1179,
  "posts": [
+  {
+   "id": "2134475127647801782",
+   "created_at": "2026-12-20T02:25:01.000Z",
+   "impressions": 186,
+   "reposts": 2,
+   "quotes": 1,
+   "likes": 4,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 1,
+   "text": "【週間人気ランキング👑 12/14〜12/20】 今週の1位は、 𝗠𝗔𝗥𝗕𝗢 𝗕𝗔𝗥 𝟵𝗞 「ダブルミント味」🌿 ミックスベリー味が2位、 グレープアイス味が3位にランクイン！ 今週はMARBO BAR 9KがTOP5のうち4つを占める結果となりました。 #BANDVAPE #週間ランキング https://t.co/EAGVaWD8pv"
+  },
   {
    "id": "2134133310259626010",
    "created_at": "2026-12-19T03:46:46.000Z",
-   "impressions": 222,
-   "reposts": 2,
+   "impressions": 397,
+   "reposts": 3,
    "quotes": 0,
-   "likes": 10,
+   "likes": 12,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -17,7 +29,7 @@
   {
    "id": "2133869736891212068",
    "created_at": "2026-12-18T10:19:25.000Z",
-   "impressions": 634,
+   "impressions": 773,
    "reposts": 3,
    "quotes": 0,
    "likes": 10,
@@ -29,7 +41,7 @@
   {
    "id": "2133867597527667196",
    "created_at": "2026-12-18T10:10:55.000Z",
-   "impressions": 29,
+   "impressions": 34,
    "reposts": 0,
    "quotes": 0,
    "likes": 1,
@@ -41,10 +53,10 @@
   {
    "id": "2133793667488026955",
    "created_at": "2026-12-18T05:17:08.000Z",
-   "impressions": 583,
+   "impressions": 632,
    "reposts": 3,
    "quotes": 2,
-   "likes": 15,
+   "likes": 14,
    "replies": 0,
    "bookmarks": 0,
    "images": 1,
@@ -53,7 +65,7 @@
   {
    "id": "2133439066767294725",
    "created_at": "2026-12-17T05:48:05.000Z",
-   "impressions": 888,
+   "impressions": 910,
    "reposts": 5,
    "quotes": 1,
    "likes": 12,
@@ -65,7 +77,7 @@
   {
    "id": "2133368652896645278",
    "created_at": "2026-12-17T01:08:17.000Z",
-   "impressions": 231,
+   "impressions": 248,
    "reposts": 2,
    "quotes": 0,
    "likes": 4,
@@ -77,7 +89,7 @@
   {
    "id": "2133361877636018430",
    "created_at": "2026-12-17T00:41:22.000Z",
-   "impressions": 1472,
+   "impressions": 1506,
    "reposts": 6,
    "quotes": 3,
    "likes": 10,
@@ -85,27 +97,29 @@
    "bookmarks": 0,
    "images": 2,
    "text": "＼ 再入荷のお知らせ ／ ✔︎ MARBO BAR 9K｜6フレーバー ✔︎ LANA PEN PLUS 9K｜4フレーバー 上記2シリーズ、計10フレーバーが再入荷しました。 #BANDVAPE #再入荷情報 https://t.co/i1jacjbZtG"
-  },
-  {
-   "id": "2133171060925485223",
-   "created_at": "2026-12-16T12:03:07.000Z",
-   "impressions": 417,
-   "reposts": 4,
-   "quotes": 0,
-   "likes": 7,
-   "replies": 1,
-   "bookmarks": 0,
-   "images": 0,
-   "text": "https://t.co/4QTreLTSMp"
   }
  ],
- "rivals_new": [],
- "rivals_total": 376,
+ "rivals_new": [
+  {
+   "account": "Cross_Vape",
+   "id": "2134190891426623853",
+   "created_at": "2026-12-19T07:35:34.000Z",
+   "impressions": 357,
+   "reposts": 3,
+   "quotes": 0,
+   "likes": 15,
+   "replies": 1,
+   "images": 1,
+   "is_quote": 0,
+   "text": "今年もやるぞ‼️ https://t.co/YNbwaaZ4X2"
+  }
+ ],
+ "rivals_total": 377,
  "rivals_median": {
-  "mymoods_vape": 342,
-  "nicohub_japan": 1586,
   "nicopuff_pr": 818,
+  "mymoods_vape": 342,
   "vapepenzonejp": 790,
-  "Cross_Vape": 303
+  "nicohub_japan": 1586,
+  "Cross_Vape": 304
  }
 }
