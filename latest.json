@@ -1,14 +1,38 @@
 {
- "fetched_at": "2027-01-01T16:42:45+09:00",
- "followers": 1380,
+ "fetched_at": "2027-01-02T16:15:46+09:00",
+ "followers": 1412,
  "posts": [
+  {
+   "id": "2139164786709418375",
+   "created_at": "2027-01-02T01:00:03.000Z",
+   "impressions": 48,
+   "reposts": 0,
+   "quotes": 0,
+   "likes": 0,
+   "replies": 0,
+   "bookmarks": 0,
+   "images": 0,
+   "text": "https://t.co/4QTreLTkWR"
+  },
+  {
+   "id": "2139164785681846500",
+   "created_at": "2027-01-02T01:00:03.000Z",
+   "impressions": 227,
+   "reposts": 5,
+   "quotes": 0,
+   "likes": 7,
+   "replies": 1,
+   "bookmarks": 0,
+   "images": 1,
+   "text": "🎍𝗡𝗘𝗪 𝗬𝗘𝗔𝗥 𝟮𝟬𝟮𝟳🐏 皆様、お正月はいかがお過ごしでしょうか。 BANDVAPEは年始も通常通り営業しております。 年末年始セールは明日1/3（日）まで。 本年も皆様にご満足いただけるサービスをお届けできるよう努めてまいります。 #BANDVAPE #年末年始 https://t.co/Po402SsjPa"
+  },
   {
    "id": "2138651399663808949",
    "created_at": "2026-12-31T15:00:02.000Z",
-   "impressions": 138,
+   "impressions": 211,
    "reposts": 0,
    "quotes": 0,
-   "likes": 1,
+   "likes": 2,
    "replies": 0,
    "bookmarks": 0,
    "images": 0,
@@ -17,11 +41,11 @@
   {
    "id": "2138651399248544085",
    "created_at": "2026-12-31T15:00:02.000Z",
-   "impressions": 3497,
-   "reposts": 158,
-   "quotes": 5,
-   "likes": 169,
-   "replies": 18,
+   "impressions": 5155,
+   "reposts": 218,
+   "quotes": 7,
+   "likes": 230,
+   "replies": 22,
    "bookmarks": 6,
    "images": 1,
    "text": "𝗛𝗔𝗣𝗣𝗬 𝗡𝗘𝗪 𝗬𝗘𝗔𝗥 𝟮𝟬𝟮𝟳 🎍 新年あけましておめでとうございます。 本年もBANDVAPEをよろしくお願いいたします。 ＼ 𝗡𝗘𝗪 𝗬𝗘𝗔𝗥 𝗚𝗜𝗩𝗘𝗔𝗪𝗔𝗬 ／ 2027年にちなんで、 LANA FIZZ 12Kを抽選で7名様にプレゼント！ 【応募方法】 ① 当店のアカウントをフォロー ② https://t.co/wk4dovLqSx"
@@ -29,7 +53,7 @@
   {
    "id": "2138564083888919016",
    "created_at": "2026-12-31T09:13:04.000Z",
-   "impressions": 51,
+   "impressions": 59,
    "reposts": 0,
    "quotes": 0,
    "likes": 0,
@@ -41,10 +65,10 @@
   {
    "id": "2138564080499900426",
    "created_at": "2026-12-31T09:13:04.000Z",
-   "impressions": 283,
+   "impressions": 347,
    "reposts": 3,
    "quotes": 0,
-   "likes": 6,
+   "likes": 7,
    "replies": 2,
    "bookmarks": 0,
    "images": 1,
@@ -53,7 +77,7 @@
   {
    "id": "2138184436181299302",
    "created_at": "2026-12-30T08:04:29.000Z",
-   "impressions": 2362,
+   "impressions": 2387,
    "reposts": 9,
    "quotes": 0,
    "likes": 22,
@@ -65,7 +89,7 @@
   {
    "id": "2137734807891447959",
    "created_at": "2026-12-29T02:17:50.000Z",
-   "impressions": 87,
+   "impressions": 100,
    "reposts": 0,
    "quotes": 0,
    "likes": 0,
@@ -73,65 +97,14 @@
    "bookmarks": 1,
    "images": 0,
    "text": "https://t.co/4QTreLTSMp"
-  },
-  {
-   "id": "2137734804682744177",
-   "created_at": "2026-12-29T02:17:49.000Z",
-   "impressions": 270,
-   "reposts": 4,
-   "quotes": 0,
-   "likes": 4,
-   "replies": 1,
-   "bookmarks": 0,
-   "images": 0,
-   "text": "＼ 𝗬𝗘𝗔𝗥 𝗘𝗡𝗗 𝗦𝗔𝗟𝗘 ／ 2026年も残りわずか。 年末セール開催中！ 今年最後のセール情報をお見逃しなく。 #BANDVAPE #年末セール https://t.co/gdYFbIWhXu"
-  },
-  {
-   "id": "2137348131054661847",
-   "created_at": "2026-12-28T00:41:19.000Z",
-   "impressions": 109,
-   "reposts": 2,
-   "quotes": 0,
-   "likes": 1,
-   "replies": 0,
-   "bookmarks": 0,
-   "images": 0,
-   "text": "https://t.co/4QTreLTSMp"
   }
  ],
- "rivals_new": [
-  {
-   "account": "Cross_Vape",
-   "id": "2138835179955532162",
-   "created_at": "2027-01-01T03:10:19.000Z",
-   "impressions": 100,
-   "reposts": 2,
-   "quotes": 0,
-   "likes": 5,
-   "replies": 0,
-   "images": 0,
-   "is_quote": 1,
-   "text": "明日で締め切り‼️ https://t.co/JYVXUSnfLc"
-  },
-  {
-   "account": "Cross_Vape",
-   "id": "2138835109596049734",
-   "created_at": "2027-01-01T03:10:02.000Z",
-   "impressions": 355,
-   "reposts": 2,
-   "quotes": 0,
-   "likes": 16,
-   "replies": 1,
-   "images": 0,
-   "is_quote": 0,
-   "text": "明けましておめでとうございます😇 今年も沢山企画するのでよろしくお願いします🙏"
-  }
- ],
+ "rivals_new": [],
  "rivals_total": 390,
  "rivals_median": {
   "nicohub_japan": 1586,
-  "Cross_Vape": 292,
   "mymoods_vape": 342,
+  "Cross_Vape": 292,
   "vapepenzonejp": 790,
   "nicopuff_pr": 818
  }
